@@ -1,0 +1,29 @@
+{
+  "description": "Frozen reconstructed stand-alone 32x32 LCO flow+Stage3 diagnosis package",
+  "source_kind": "reconstructed from historical source records; PACE not rerun",
+  "files": {
+    ".gitignore": "96f82eed29b35899336e9537573f502ea58c00f40cc78f0d5e6ef8608dff885f",
+    "README.md": "06a735d081ee890b742b29172589dec965ba4f5b060f1000533996e0fc733380",
+    "compare_results.py": "113d7e55940b7f74dcdf96e94104f2edcab2822039141a80bda6ab8f0d5da755",
+    "diagnosis/TUfRG_diagnose.py": "835cbfd77c9102417dccee86c374256a35aab1a02bf3324616d0923e4841c42c",
+    "diagnosis/TUfRG_physics.py": "c3172ff8cceec6ed974814653ff6246e2cf4c9d87cbc77109e51c9268d838014",
+    "diagnosis/TUfRG_restore.c": "29f9acb5c3dd6b56fe6ce54251fdf47344bd81f35b41d265e58e4e24518777f9",
+    "diagnosis/stage3_final_gate.py": "cb6641955e2e809b84416da43eb2d3cffb414bc9a996da844ff4265ab0530082",
+    "flow/TUfRG_archive.py": "43b25f4a79150e6eb4ee1883f834007af89d3cf431836c1c3b1a286e9ee9ec58",
+    "flow/TUfRG_model.py": "a7cbb34ffc054af8be756011f15b064cf8924b2ecbacbe812377a54a34d6e2d2",
+    "flow/TUfRG_runner.py": "b4594a7689d018404b6f16b8c9022e31ede75f8901e932c221467731a054e112",
+    "flow/run_sparse_two.py": "cb9dd6477767aea46a0a2f74e550a217b135a3790d29416079583268f1bebfe3",
+    "reference_outputs/F.dat": "8e6756d82554164f2858845424522e390913ad123042c2940e4b3315d16ae716",
+    "reference_outputs/T.dvg": "5618f0103de154c445cfee47334ee12b37b0864f23d3b20f755fe39e2567e919",
+    "reference_outputs/final/diagnosis.json": "08513744680bd7f9fafd37db76ff3bac378a9c79a9a51f22dd55a4b3f32cd128",
+    "reference_outputs/final/leading_modes.npz": "e6d735cc96b363277ecbfffc4ed15669ca2b57621b3a1573d044921ce5832572",
+    "reference_outputs/final/stage3_final_gate.json": "63db931394ab8e632670aa82494d8b6758bf0b4d8f72aa11fb3de0d4e13bebb3",
+    "reference_outputs/iter_0072/diagnosis.json": "3321de5e85c160e927a414e56e90dc36fb675c53981dfa7e2199a1d7c031f31b",
+    "reference_outputs/iter_0072/leading_modes.npz": "f5e6c7a8bb42974b1519c3d130f47b78ed37dac2ddb74e32ced48130c04ca33f",
+    "reference_outputs/iter_0072/stage3_final_gate.json": "799c7f27808e580d5824274d68d576aa872eb868943e736db6231f828b0014ef",
+    "reference_outputs/metadata.json": "4897d8e6109a4404e788946f9fa62c21a2bb63cd74def2f13fd51e0d24b0b1d3",
+    "slurm/01_flow.sbatch": "316c856c054ae337e121f3d9ede1e1d43e916616296ba895624a5b9d0d18487d",
+    "slurm/02_stage3.sbatch": "cabee7e603e7847b0abb624849ccc7279cc44abe81f5149481e266e3872acaf1",
+    "verify_bundle.py": "ed77053ad3bf5b7591b321c61845754eaa5d27255674e256f1d8d9e6d84a16c0"
+  }
+}
