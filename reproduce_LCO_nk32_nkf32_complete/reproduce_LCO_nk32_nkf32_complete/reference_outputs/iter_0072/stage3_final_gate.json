@@ -1,0 +1,18 @@
+{
+  "status": "STAGE3_FINAL_GATE_PASSED",
+  "case": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/snapshots/iter_0072",
+  "n_sectors": 19,
+  "n_degenerate_sectors": 9,
+  "saved_eigenmode_arrays": 76,
+  "max_orthonormality_error": 1.1499575341847563e-15,
+  "max_projector_type_weight_error": 6.661338147750939e-16,
+  "momentum_coverage": {
+    "PH": "selected self-inverse q only",
+    "PP": "Gamma only",
+    "selected_count": 4,
+    "total_BZ_points": 1024,
+    "is_full_BZ": false,
+    "q_minus_q_paired_generic": false
+  },
+  "soc141_reference_checked": false
+}

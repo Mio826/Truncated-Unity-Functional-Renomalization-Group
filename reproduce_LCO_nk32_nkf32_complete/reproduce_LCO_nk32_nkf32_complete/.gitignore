@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.out
+*.err
+logs/
+*.log
+*.so
+restore_full_projected
+*.fixture
+*.bin
+*.dvg
+!reference_outputs/T.dvg

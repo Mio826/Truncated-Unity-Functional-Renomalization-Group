@@ -1,0 +1,215 @@
+{
+  "binary_sha256": "cd300dd6ccc9b1f972ff8d93a3478db0695ba1465e3423951bdb9674d3e4e69b",
+  "case": "lnn0p5_U3p0_V1p5_nk32_nkf32",
+  "files": {
+    "F": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/F.dat",
+    "T": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/T.dvg",
+    "metadata": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/metadata.json"
+  },
+  "flow_report": {
+    "flow_file": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/F.dat",
+    "last_row": {
+      "Lambda": 0.010008449668664625,
+      "chan_C": 1161.697988500934,
+      "chan_D": 1161.697988500927,
+      "chan_P": 2.1600684381506667,
+      "dLambda": -0.00013567019828040886,
+      "euler_next": false,
+      "iter": 75,
+      "loop_ph": 1.2759725431306392,
+      "loop_pp": 1.787495941033972,
+      "vertex_max": 1161.697988500934
+    },
+    "n_steps_completed": 76,
+    "reached_iteration_cap": false,
+    "stopped_by_euler_next": true
+  },
+  "input_params": {
+    "U": 3.0,
+    "V1": 1.5,
+    "V2": 0.0,
+    "V3": 0.0,
+    "filling_mode": "fixed_filling",
+    "filling_ngrid": 120,
+    "lambda_nn": 0.5,
+    "lambda_nnn": 0.0,
+    "lambda_rashba": 0.0,
+    "mu": 0.0,
+    "t": 1.0,
+    "target_filling": 0.4166666666666667
+  },
+  "mesh": {
+    "nk": 32,
+    "nkf": 32,
+    "tu_distance": 2.01
+  },
+  "model_summary": {
+    "SU2": 0,
+    "metadata": {
+      "filling_report": {
+        "estimated_filling": 0.4166666666666667,
+        "filling_error": 0.0,
+        "filling_mode": "fixed_filling",
+        "method": "sorted_spectrum_quantile",
+        "ngrid": 120,
+        "ntotal_states_on_grid": 86400,
+        "resolved_mu": -1.3678193530162215e-32,
+        "target_filling": 0.4166666666666667,
+        "target_states_on_grid": 36000.0
+      },
+      "gauge_note": "real-space/orbital TU model; no Bloch gauge fixing used in model construction",
+      "hop_summary": {
+        "imag/SOC": 24,
+        "onsite": 6,
+        "real": 24
+      },
+      "input_params": {
+        "U": 3.0,
+        "V1": 1.5,
+        "V2": 0.0,
+        "V3": 0.0,
+        "filling_mode": "fixed_filling",
+        "filling_ngrid": 120,
+        "lambda_nn": 0.5,
+        "lambda_nnn": 0.0,
+        "lambda_rashba": 0.0,
+        "mu": 0.0,
+        "t": 1.0,
+        "target_filling": 0.4166666666666667
+      },
+      "model_checksum": "b5dacf0a30eb86f94c2d1838a7f4f225",
+      "model_outfile": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/T.dvg",
+      "nk": 32,
+      "nkf": 32,
+      "q_indices": {
+        "Gamma": 0,
+        "M1": 512,
+        "M2": 16,
+        "M3": 528
+      },
+      "resolved_params": {
+        "U": 3.0,
+        "V1": 1.5,
+        "V2": 0.0,
+        "V3": 0.0,
+        "filling_mode": "fixed_filling",
+        "filling_ngrid": 120,
+        "lambda_nn": 0.5,
+        "lambda_nnn": 0.0,
+        "lambda_rashba": 0.0,
+        "mu": -1.3678193530162215e-32,
+        "t": 1.0,
+        "target_filling": 0.4166666666666667
+      },
+      "sanity_report": {
+        "estimated_filling_at_fermi_zero": 0.4166666666666667,
+        "expected_Sz_conserved": true,
+        "high_symmetry_energies_shifted": {
+          "Gamma": [
+            -4.000000000000001,
+            -4.000000000000001,
+            0.26794919243112236,
+            0.26794919243112236,
+            3.7320508075688776,
+            3.7320508075688776
+          ],
+          "K": [
+            -2.802991560423445,
+            -2.802991560423444,
+            0.1336516517218645,
+            0.13365165172186486,
+            2.6693399087015783,
+            2.6693399087015797
+          ],
+          "M1": [
+            -2.23606797749979,
+            -2.23606797749979,
+            0.0,
+            0.0,
+            2.23606797749979,
+            2.23606797749979
+          ],
+          "M2": [
+            -2.23606797749979,
+            -2.23606797749979,
+            1.4378231129365974e-32,
+            1.4378231129365974e-32,
+            2.23606797749979,
+            2.23606797749979
+          ],
+          "M3": [
+            -2.23606797749979,
+            -2.236067977499789,
+            1.5100910986313593e-32,
+            1.5100910986313593e-32,
+            2.236067977499788,
+            2.23606797749979
+          ]
+        },
+        "hop_summary": {
+          "imag/SOC": 24,
+          "onsite": 6,
+          "real": 24
+        },
+        "max_Hdn_minus_Hup_star_minus_k": 1.5543122344752192e-15,
+        "max_Sz_commutator_error": 0.0,
+        "max_hermiticity_error": 3.3306690738754696e-16,
+        "max_spin_offdiag_block_norm": 0.0,
+        "max_time_reversal_error": 1.7237679217925006e-15,
+        "parameters": {
+          "lambda_nn": 0.5,
+          "lambda_nnn": 0.0,
+          "lambda_rashba": 0.0,
+          "mu": -1.3678193530162215e-32,
+          "t": 1.0
+        },
+        "target_filling_5_over_12": 0.4166666666666667
+      },
+      "tu_distance": 2.01,
+      "vertex_convention": "official_s1minus1",
+      "vertex_summary": {
+        "NN_V1_like": 12,
+        "onsite_U_like": 3
+      }
+    },
+    "n_hop": 54,
+    "n_orb": 3,
+    "n_spin": 2,
+    "n_tu_ff": 141,
+    "n_vert": 15
+  },
+  "output_dir": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32",
+  "postprocess_report": {
+    "postprocess_file": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/snapshots/final/O.dvg",
+    "tu_channel_calc_project": 0,
+    "tu_lingap_solver_mode": "sss",
+    "tu_n_decomp_values": 16,
+    "tu_n_singular_values": 16
+  },
+  "snapshot_policy": {
+    "final_saved_at_actual_last_step": true,
+    "max_O_files": 2,
+    "precritical_requires_euler_continue": true,
+    "precritical_threshold": 35.0
+  },
+  "snapshots": [
+    {
+      "Lambda": 0.010900043965257315,
+      "O": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/snapshots/iter_0072/O.dvg",
+      "O_size_bytes": 26503301213,
+      "iter": 72,
+      "name": "iter_0072",
+      "vertex_max": 38.01200140476615
+    },
+    {
+      "Lambda": 0.010008449668664625,
+      "O": "/storage/scratch1/4/mli826/divERGe_test_run/runs/nk32_nkf32_SOC_convergence/lnn0p5_U3p0_V1p5_nk32_nkf32/snapshots/final/O.dvg",
+      "O_size_bytes": 26503301213,
+      "iter": 75,
+      "name": "final",
+      "vertex_max": 1161.697988500934
+    }
+  ],
+  "status": "success",
+  "vertex_convention": "official_s1minus1"
+}
